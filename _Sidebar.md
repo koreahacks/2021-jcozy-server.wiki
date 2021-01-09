@@ -9,7 +9,7 @@
 ***
 
 * 메인 페이지🤑
-  * [<미완성>타임어택 퀘스트 가져오기](https://github.com/koreahacks/2021-jcozy-server/wiki/%ED%83%80%EC%9E%84%EC%96%B4%ED%83%9D-%ED%80%98%EC%8A%A4%ED%8A%B8-%EA%B0%80%EC%A0%B8%EC%98%A4%EA%B8%B0)
+  * [타임어택 퀘스트 가져오기](https://github.com/koreahacks/2021-jcozy-server/wiki/%ED%83%80%EC%9E%84%EC%96%B4%ED%83%9D-%ED%80%98%EC%8A%A4%ED%8A%B8-%EA%B0%80%EC%A0%B8%EC%98%A4%EA%B8%B0)
   * [퀘스트 도전화면](https://github.com/koreahacks/2021-jcozy-server/wiki/%ED%80%98%EC%8A%A4%ED%8A%B8-%EB%8F%84%EC%A0%84%ED%99%94%EB%A9%B4)
   * [타임어택 - 실시간 인증사진](https://github.com/koreahacks/2021-jcozy-server/wiki/%ED%83%80%EC%9E%84%EC%96%B4%ED%83%9D---%EC%8B%A4%EC%8B%9C%EA%B0%84-%EC%9D%B8%EC%A6%9D)
   * [메인퀘스트 가져오기](https://github.com/koreahacks/2021-jcozy-server/wiki/%EB%A9%94%EC%9D%B8%ED%80%98%EC%8A%A4%ED%8A%B8-%EA%B0%80%EC%A0%B8%EC%98%A4%EA%B8%B0)
