@@ -18,6 +18,6 @@
   * [메인/서브퀘스트 도전화면 - 후기탭]
   * [서브퀘스트 더보기](https://github.com/koreahacks/2021-jcozy-server/wiki/%EC%84%9C%EB%B8%8C%ED%80%98%EC%8A%A4%ED%8A%B8-%EB%8D%94%EB%B3%B4%EA%B8%B0)
   * [광고퀘스트 가져오기](https://github.com/koreahacks/2021-jcozy-server/wiki/%EA%B4%91%EA%B3%A0%ED%80%98%EC%8A%A4%ED%8A%B8-%EA%B0%80%EC%A0%B8%EC%98%A4%EA%B8%B0)
-  * [퀘스트 도전하기(인증사진 올리기)]
+  * [퀘스트 도전하기(인증사진 올리기)](https://github.com/koreahacks/2021-jcozy-server/wiki/%ED%80%98%EC%8A%A4%ED%8A%B8-%EB%8F%84%EC%A0%84(%EC%9D%B8%EC%A6%9D%EC%82%AC%EC%A7%84-%EC%98%AC%EB%A6%AC%EA%B8%B0))
   * [퀘스트 인증 완료화면]
 ***
