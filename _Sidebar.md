@@ -13,7 +13,7 @@
   * [타임어택 퀘스트 도전화면]
   * [타임어택 도전한 사람들 인증사진]
   * [메인퀘스트 가져오기](https://github.com/koreahacks/2021-jcozy-server/wiki/%EB%A9%94%EC%9D%B8%ED%80%98%EC%8A%A4%ED%8A%B8-%EA%B0%80%EC%A0%B8%EC%98%A4%EA%B8%B0)
-  * [서브퀘스트 가져오기]
+  * [서브퀘스트 가져오기](https://github.com/koreahacks/2021-jcozy-server/wiki/%EC%84%9C%EB%B8%8C%ED%80%98%EC%8A%A4%ED%8A%B8-%EA%B0%80%EC%A0%B8%EC%98%A4%EA%B8%B0)
   * [메인/서브퀘스트 도전화면]
   * [메인/서브퀘스트 도전화면 - 후기탭]
   * [서브퀘스트 더보기]
