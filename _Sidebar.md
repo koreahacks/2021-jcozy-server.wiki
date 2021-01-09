@@ -2,7 +2,7 @@
 
 * 마이페이지😋
   * [마이페이지 조회](https://github.com/koreahacks/2021-jcozy-server/wiki/%EB%A7%88%EC%9D%B4%ED%8E%98%EC%9D%B4%EC%A7%80-%EC%A1%B0%ED%9A%8C)
-  * [랭킹 탑10 조회]()
+  * [랭킹 탑10 조회](https://github.com/koreahacks/2021-jcozy-server/wiki/%EB%9E%AD%ED%82%B9-%ED%83%9110-%EC%A1%B0%ED%9A%8C)
   * [히스토리 조회]()
   * [도장판 조회]()
 
